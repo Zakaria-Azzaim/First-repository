@@ -1,0 +1,16 @@
+{
+  "max_age_hours": 36,
+  "greenhouse_boards": ["gitlab", "canonical", "deel", "remotecom", "doist", "grafana"],
+  "lever_boards": ["welocalize", "kraken"],
+  "ashby_boards": ["linear", "posthog", "supabase"],
+  "role_keywords": ["engineer", "developer", "specialist", "analyst"],
+  "niche_keywords": ["emea", "europe", "cet", "utc", "french", "arabic", "async"],
+  "exclude_keywords": [
+    "us only", "usa only", "united states only", "americas only",
+    "security clearance", "talent pool", "general application",
+    "future opportunities", "staffing", "senior director", "vp"
+  ],
+  "llm_base_url": "https://groq.com",
+  "llm_model": "llama-3.3-70b-versatile",
+  "min_score": 75
+}
